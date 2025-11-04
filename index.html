@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Calendario de contenidos - Noviembre 2025</title>
+	<style>
+		:root{
+			--promocional:#ff6b6b;
+			--educativo:#4da6ff;
+			--conexion:#4cd964;
+			--interaccion:#ffb86b;
+			--bg:#f7f7fb;
+			--card:#ffffff;
+			--muted:#666;
+			--border:#e1e4ee;
+			font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+		}
+		body{background:var(--bg);margin:0;padding:24px;color:#111}
+		h1{margin:0 0 12px;font-size:20px}
+		.controls{display:flex;gap:8px;align-items:center;margin-bottom:12px}
+		button{background:#222;color:#fff;border:none;padding:8px 12px;border-radius:6px;cursor:pointer}
+		.legend{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+		.legend .item{display:flex;align-items:center;gap:6px}
+		.chip{width:14px;height:14px;border-radius:4px}
+		.calendar{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:12px}
+		table{width:100%;border-collapse:collapse}
+		th{padding:8px 6px;text-align:center;background:#fff;font-weight:600;color:var(--muted)}
+		td{vertical-align:top;border:1px solid var(--border);padding:8px;height:140px}
+		.daynum{font-weight:700;margin-bottom:6px}
+		.entry{background:rgba(0,0,0,0.03);padding:6px;border-radius:6px;font-size:13px;margin-bottom:6px}
+		.format{font-weight:700}
+		.pill{display:inline-block;padding:2px 6px;border-radius:12px;font-size:11px;color:#fff;margin-left:6px}
+		.promocional{background:var(--promocional)}
+		.educativo{background:var(--educativo)}
+		.conexion{background:var(--conexion)}
+		.interaccion{background:var(--interaccion)}
+		details{font-size:13px}
+		summary{cursor:pointer}
+		@media (max-width:900px){td{height:auto;padding:6px;font-size:13px} .entry{font-size:12px}}
+	</style>
+</head>
+<body>
+	<h1>Calendario de contenidos — Noviembre 2025</h1>
+	<div class="controls">
+		<button onclick="window.print()">Imprimir / Exportar</button>
+			<div style="color:var(--muted);font-size:13px">Leyenda: 🎬 Reel — 🖼️ Carrusel</div>
+			<div style="margin-left:auto;display:flex;gap:8px;align-items:center">
+				<button id="markAll" title="Marcar todos">Marcar todos</button>
+				<button id="unmarkAll" title="Desmarcar todos">Desmarcar todos</button>
+				<button id="clearAll" title="Borrar marcados">Borrar marcados</button>
+			</div>
+	</div>
+
+	<div class="legend">
+		<div class="item"><span class="chip promocional"></span> Promocional</div>
+		<div class="item"><span class="chip educativo"></span> Educativo</div>
+		<div class="item"><span class="chip conexion"></span> Conexión</div>
+		<div class="item"><span class="chip interaccion"></span> Interacción</div>
+	</div>
+
+	<div class="calendar">
+		<table>
+			<thead>
+				<tr>
+					<th>Dom</th>
+					<th>Lun</th>
+					<th>Mar</th>
+					<th>Mié</th>
+					<th>Jue</th>
+					<th>Vie</th>
+					<th>Sáb</th>
+				</tr>
+			</thead>
+			<tbody>
+				<!-- Nov 1, 2025 es sábado; así que la primera semana tendrá celdas vacías hasta el sábado -->
+				<tr>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+								<td>
+									<div class="daynum">1</div>
+									<div><label><input type="checkbox" class="done" data-day="1"> Hecho</label></div>
+						<div class="entry"><span class="format">🎬 Reel</span><span class="pill promocional">Promocional</span></div>
+						<div><strong>Idea:</strong> “Corre, salta y juega con estilo”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div><strong>Mostrar a niños usando tenis en actividades diarias</strong></div>
+							<div style="margin-top:6px"><strong>Estructura detallada:</strong>
+								<div>1️⃣ Inicio (0–3s): toma en cámara lenta de niños corriendo con texto: “Tenis que aguantan su ritmo.”</div>
+								<div>2️⃣ Desarrollo (4–10s): clips de saltos, juegos, sonrisas.</div>
+								<div>3️⃣ Cierre (11–15s): logo + CTA “Descubre la colección escolar en [marca].”</div>
+							</div>
+						</details>
+					</td>
+				</tr>
+
+				<!-- Semana 2 -->
+				<tr>
+								<td>
+									<div class="daynum">2</div>
+									<div><label><input type="checkbox" class="done" data-day="2"> Hecho</label></div>
+						<div class="entry"><span class="format">🖼️ Carrusel</span><span class="pill educativo">Educativo</span></div>
+						<div><strong>Idea:</strong> “Guía rápida: ¿Cómo elegir la talla perfecta?”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: portada atractiva con título.
+								<div>2–4: pasos ilustrados (mide, compara, revisa ajuste).</div>
+								<div>5: recomendación final + CTA “Guarda este post para tu próxima compra.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">3</div>
+									<div><label><input type="checkbox" class="done" data-day="3"> Hecho</label></div>
+						<div class="entry"><span class="format">🎬 Reel</span><span class="pill conexion">Conexión</span></div>
+						<div><strong>Idea:</strong> “Un día con los pequeños atletas”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: inicio con niño preparándose para la escuela.</div>
+							<div>2: escenas en clase y deporte.</div>
+							<div>3: cierre con texto “Todo el día cómodos con [marca].” Música alegre.</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">4</div>
+									<div><label><input type="checkbox" class="done" data-day="4"> Hecho</label></div>
+						<div class="entry"><span class="format">🖼️ Carrusel</span><span class="pill interaccion">Interacción</span></div>
+						<div><strong>Idea:</strong> “¿Qué estilo te gusta más?”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: portada con pregunta.
+								<div>2–4: cada lámina muestra un modelo distinto (urbano, deportivo, escolar).</div>
+								<div>5: CTA: “Comenta tu favorito y participa por un descuento.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">5</div>
+									<div><label><input type="checkbox" class="done" data-day="5"> Hecho</label></div>
+						<div class="entry"><span class="format">🎬 Reel</span><span class="pill promocional">Promocional</span></div>
+						<div><strong>Idea:</strong> “De la escuela al parque sin cambiar de tenis”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: niño saliendo de la escuela.
+								<div>2: transición al parque jugando.</div>
+								<div>3: texto: “Un solo par para todo el día.”</div>
+								<div>4: logo + CTA: “Conoce el modelo X.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">6</div>
+									<div><label><input type="checkbox" class="done" data-day="6"> Hecho</label></div>
+						<div class="entry"><span class="format">🖼️ Carrusel</span><span class="pill educativo">Educativo</span></div>
+						<div><strong>Idea:</strong> “Top 5 beneficios del calzado deportivo correcto”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: portada colorida.
+								<div>2–5: cada lámina = un beneficio (postura, amortiguación, respiración, seguridad, rendimiento).</div>
+								<div>6: cierre con “Elige calidad, elige [marca].”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">7</div>
+									<div><label><input type="checkbox" class="done" data-day="7"> Hecho</label></div>
+						<div class="entry"><span class="format">🎬 Reel</span><span class="pill conexion">Conexión</span></div>
+						<div><strong>Idea:</strong> “Historias reales: mamá orgullosa”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: mamá contando en 1 frase su experiencia.
+								<div>2: video o foto de su hijo usando los tenis.</div>
+								<div>3: texto final: “Hechos para durar todo el ciclo escolar.”</div>
+							</div>
+						</details>
+					</td>
+				</tr>
+
+				<!-- Semana 3 -->
+				<tr>
+								<td>
+									<div class="daynum">8</div>
+									<div><label><input type="checkbox" class="done" data-day="8"> Hecho</label></div>
+						<div class="entry"><span class="format">🖼️ Carrusel</span><span class="pill interaccion">Interacción</span></div>
+						<div><strong>Idea:</strong> “Encuesta rápida: ¿Qué talla usa tu hijo?”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: portada con pregunta.
+								<div>2: opciones visuales por rango de tallas.</div>
+								<div>3: CTA: “Comenta la talla y recibe una sorpresa.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">9</div>
+									<div><label><input type="checkbox" class="done" data-day="9"> Hecho</label></div>
+						<div class="entry"><span class="format">🎬 Reel</span><span class="pill promocional">Promocional</span></div>
+						<div><strong>Idea:</strong> “¡Nuevo lanzamiento urbano!”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: intro con música moderna y texto “Nuevo lanzamiento 🔥.”
+								<div>2: clips en movimiento de los tenis.</div>
+								<div>3: detalle de diseño.</div>
+								<div>4: CTA: “Disponible en tienda y online.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">10</div>
+									<div><label><input type="checkbox" class="done" data-day="10"> Hecho</label></div>
+						<div class="entry"><span class="format">🖼️ Carrusel</span><span class="pill educativo">Educativo</span></div>
+						<div><strong>Idea:</strong> “Cómo cuidar los tenis para que duren más”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: portada.
+								<div>2–5: consejos (no lavadora, secado natural, limpieza de suela, guardado).</div>
+								<div>6: CTA: “Comparte con otro papá/mamá.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">11</div>
+									<div><label><input type="checkbox" class="done" data-day="11"> Hecho</label></div>
+						<div class="entry"><span class="format">🎬 Reel</span><span class="pill conexion">Conexión</span></div>
+						<div><strong>Idea:</strong> “Pequeños campeones locales”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: escenas de niños jugando fútbol o básquet.
+								<div>2: texto: “Ellos también confían en [marca].”</div>
+								<div>3: cierre con logo + “Hecho en Gto con orgullo.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">12</div>
+									<div><label><input type="checkbox" class="done" data-day="12"> Hecho</label></div>
+						<div class="entry"><span class="format">🖼️ Carrusel</span><span class="pill interaccion">Interacción</span></div>
+						<div><strong>Idea:</strong> “Completa la frase…”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: portada: “Mi hijo no sale sin sus ____.”
+								<div>2–4: opciones con emojis.</div>
+								<div>5: CTA: “Comenta y participa por un regalo.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">13</div>
+									<div><label><input type="checkbox" class="done" data-day="13"> Hecho</label></div>
+						<div class="entry"><span class="format">🎬 Reel</span><span class="pill promocional">Promocional</span></div>
+						<div><strong>Idea:</strong> “Promo escolar: ¡2x1 en pares seleccionados!”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: texto inicial con animación: “¡2x1 solo esta semana!”
+								<div>2: clips de productos.</div>
+								<div>3: contadores visuales.</div>
+								<div>4: CTA directo: “Corre antes del viernes.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">14</div>
+									<div><label><input type="checkbox" class="done" data-day="14"> Hecho</label></div>
+						<div class="entry"><span class="format">🖼️ Carrusel</span><span class="pill educativo">Educativo</span></div>
+						<div><strong>Idea:</strong> “Errores comunes al comprar calzado infantil”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: portada.
+								<div>2–5: cada lámina = error + cómo evitarlo.</div>
+								<div>6: CTA: “Guarda para tu próxima compra.”</div>
+							</div>
+						</details>
+					</td>
+				</tr>
+
+				<!-- Semana 4 -->
+				<tr>
+								<td>
+									<div class="daynum">15</div>
+									<div><label><input type="checkbox" class="done" data-day="15"> Hecho</label></div>
+						<div class="entry"><span class="format">🎬 Reel</span><span class="pill conexion">Conexión</span></div>
+						<div><strong>Idea:</strong> “Lo que dicen nuestros clientes”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: montaje de clips o fotos de clientes.
+								<div>2: frases tipo “Cómodos y duraderos.”</div>
+								<div>3: logo + “Gracias por confiar.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">16</div>
+									<div><label><input type="checkbox" class="done" data-day="16"> Hecho</label></div>
+						<div class="entry"><span class="format">🖼️ Carrusel</span><span class="pill interaccion">Interacción</span></div>
+						<div><strong>Idea:</strong> “Trivia del calzado 👟”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: portada con título.
+								<div>2–4: preguntas con opciones A/B.</div>
+								<div>5: respuestas + CTA: “Comenta cuántas acertaste.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">17</div>
+									<div><label><input type="checkbox" class="done" data-day="17"> Hecho</label></div>
+						<div class="entry"><span class="format">🎬 Reel</span><span class="pill promocional">Promocional</span></div>
+						<div><strong>Idea:</strong> “Tenis resistentes a todo”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: niño saltando charcos.
+								<div>2: cámara lenta en suela antideslizante.</div>
+								<div>3: texto: “Diseñados para durar.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">18</div>
+									<div><label><input type="checkbox" class="done" data-day="18"> Hecho</label></div>
+						<div class="entry"><span class="format">🖼️ Carrusel</span><span class="pill educativo">Educativo</span></div>
+						<div><strong>Idea:</strong> “Tipos de suelas: elige la ideal”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: portada.
+								<div>2–4: fotos y descripciones de cada tipo.</div>
+								<div>5: recomendación final por edad.</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">19</div>
+									<div><label><input type="checkbox" class="done" data-day="19"> Hecho</label></div>
+						<div class="entry"><span class="format">🎬 Reel</span><span class="pill conexion">Conexión</span></div>
+						<div><strong>Idea:</strong> “De Purísima para todo México 🇲🇽”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: clips de taller, equipo y entrega.
+								<div>2: texto: “Hecho con orgullo guanajuatense.”</div>
+								<div>3: cierre con música regional moderna.</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">20</div>
+									<div><label><input type="checkbox" class="done" data-day="20"> Hecho</label></div>
+						<div class="entry"><span class="format">🖼️ Carrusel</span><span class="pill interaccion">Interacción</span></div>
+						<div><strong>Idea:</strong> “Vota por el color favorito 🎨”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: portada colorida.
+								<div>2–4: cada lámina = un color de modelo.</div>
+								<div>5: CTA: “Comenta el que más te gusta.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">21</div>
+									<div><label><input type="checkbox" class="done" data-day="21"> Hecho</label></div>
+						<div class="entry"><span class="format">🎬 Reel</span><span class="pill promocional">Promocional</span></div>
+						<div><strong>Idea:</strong> “Colección urbana: estilo que se nota”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: clips de niños caminando en la calle.
+								<div>2: close-up al diseño.</div>
+								<div>3: texto: “Conquista el recreo con estilo.”</div>
+							</div>
+						</details>
+					</td>
+				</tr>
+
+				<!-- Semana 5 -->
+				<tr>
+								<td>
+									<div class="daynum">22</div>
+									<div><label><input type="checkbox" class="done" data-day="22"> Hecho</label></div>
+						<div class="entry"><span class="format">🖼️ Carrusel</span><span class="pill educativo">Educativo</span></div>
+						<div><strong>Idea:</strong> “Cómo saber si el calzado ya no le queda”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: portada.
+								<div>2–5: ejemplos de señales (desgaste, quejas, dedos marcados).</div>
+								<div>6: CTA: “Revisa hoy los tenis de tu hijo.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">23</div>
+									<div><label><input type="checkbox" class="done" data-day="23"> Hecho</label></div>
+						<div class="entry"><span class="format">🎬 Reel</span><span class="pill conexion">Conexión</span></div>
+						<div><strong>Idea:</strong> “Papás que inspiran”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: papá/mamá hablando 1 frase sobre deporte y familia.
+								<div>2: escenas con su hijo.</div>
+								<div>3: cierre: “Crecen activos, crecen felices.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">24</div>
+									<div><label><input type="checkbox" class="done" data-day="24"> Hecho</label></div>
+						<div class="entry"><span class="format">🖼️ Carrusel</span><span class="pill interaccion">Interacción</span></div>
+						<div><strong>Idea:</strong> “Dinos tu deporte favorito 🏀⚽🏃‍♂️”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: portada con pregunta.
+								<div>2–4: opciones visuales con emojis.</div>
+								<div>5: CTA: “Comenta y etiqueta a tu mini atleta.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">25</div>
+									<div><label><input type="checkbox" class="done" data-day="25"> Hecho</label></div>
+						<div class="entry"><span class="format">🎬 Reel</span><span class="pill promocional">Promocional</span></div>
+						<div><strong>Idea:</strong> “Envíos rápidos en tu zona”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: clips de empaques listos.
+								<div>2: entregas locales.</div>
+								<div>3: texto: “Compra hoy, recíbelo mañana.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">26</div>
+									<div><label><input type="checkbox" class="done" data-day="26"> Hecho</label></div>
+						<div class="entry"><span class="format">🖼️ Carrusel</span><span class="pill educativo">Educativo</span></div>
+						<div><strong>Idea:</strong> “¿Por qué elegir materiales transpirables?”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: portada.
+								<div>2–5: fotos macro con descripción de cada material.</div>
+								<div>6: recomendación final + CTA: “Descubre nuestros modelos.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">27</div>
+									<div><label><input type="checkbox" class="done" data-day="27"> Hecho</label></div>
+						<div class="entry"><span class="format">🎬 Reel</span><span class="pill conexion">Conexión</span></div>
+						<div><strong>Idea:</strong> “Antes y después: tenis viejos vs nuevos”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: inicio humorístico con tenis viejos.
+								<div>2: transición a nuevos.</div>
+								<div>3: texto: “Renueva su energía.” Música graciosa.</div>
+							</div>
+						</details>
+					</td>
+				</tr>
+
+				<!-- Semana 6 (últimos días) -->
+				<tr>
+								<td>
+									<div class="daynum">28</div>
+									<div><label><input type="checkbox" class="done" data-day="28"> Hecho</label></div>
+						<div class="entry"><span class="format">🖼️ Carrusel</span><span class="pill interaccion">Interacción</span></div>
+						<div><strong>Idea:</strong> “Elige tu outfit escolar favorito”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: portada.
+								<div>2–4: outfits distintos.</div>
+								<div>5: CTA: “Comenta tu combinación favorita.”</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">29</div>
+									<div><label><input type="checkbox" class="done" data-day="29"> Hecho</label></div>
+						<div class="entry"><span class="format">🎬 Reel</span><span class="pill promocional">Promocional</span></div>
+						<div><strong>Idea:</strong> “¡Remate de temporada!”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: texto animado: “Hasta 40% de descuento.”
+								<div>2: mostrar pares destacados.</div>
+								<div>3: contador + CTA.</div>
+							</div>
+						</details>
+					</td>
+								<td>
+									<div class="daynum">30</div>
+									<div><label><input type="checkbox" class="done" data-day="30"> Hecho</label></div>
+						<div class="entry"><span class="format">🖼️ Carrusel</span><span class="pill conexion">Conexión</span></div>
+						<div><strong>Idea:</strong> “Gracias por ser parte de nuestra historia 💙”</div>
+						<details>
+							<summary>Estructura</summary>
+							<div>1: portada con agradecimiento.
+								<div>2–5: fotos de clientes o equipo.</div>
+								<div>6: cierre: “Juntos seguimos creciendo.”</div>
+							</div>
+						</details>
+					</td>
+					<td></td>
+					<td></td>
+					<td></td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+
+	<p style="margin-top:12px;color:var(--muted);font-size:13px">Este calendario utiliza <strong>Novembre 2025</strong> como referencia; cada celda contiene: Formato, Pilar, Idea y la Estructura detallada (usa el botón "Imprimir" para exportarlo a PDF).</p>
+		<script>
+			// Persistencia de casillas "Hecho" en localStorage
+			document.addEventListener('DOMContentLoaded', ()=>{
+				const inputs = document.querySelectorAll('input.done');
+				inputs.forEach(input=>{
+					const day = input.dataset.day;
+					const key = 'nov2025-' + day;
+					const saved = localStorage.getItem(key);
+					if(saved === 'true') input.checked = true;
+					input.addEventListener('change', ()=>{
+						try{
+							localStorage.setItem(key, input.checked);
+						}catch(e){console.warn('No se pudo guardar en localStorage', e)}
+					});
+				});
+
+				// Botones globales
+				const markAll = document.getElementById('markAll');
+				const unmarkAll = document.getElementById('unmarkAll');
+				const clearAll = document.getElementById('clearAll');
+				markAll && markAll.addEventListener('click', ()=>{
+					inputs.forEach(i=>{ i.checked = true; localStorage.setItem('nov2025-'+i.dataset.day, true); });
+				});
+				unmarkAll && unmarkAll.addEventListener('click', ()=>{
+					inputs.forEach(i=>{ i.checked = false; localStorage.setItem('nov2025-'+i.dataset.day, false); });
+				});
+				clearAll && clearAll.addEventListener('click', ()=>{
+					if(!confirm('¿Borrar todos los marcados del calendario?')) return;
+					inputs.forEach(i=>{ i.checked = false; localStorage.removeItem('nov2025-'+i.dataset.day); });
+				});
+			});
+		</script>
+</body>
+</html>
+
